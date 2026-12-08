@@ -1,0 +1,6 @@
+{
+  "name": "canaille",
+  "version": "0.1.0",
+  "description": "Companion to the Canaille guard: a tool agents call to request a permission, and a pane that shows refusals and requests.",
+  "types": "./types/index.d.ts"
+}

@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "denyHint": "Ask the owner.",
+  "rules": [
+    {
+      "id": "secrets-folder",
+      "class": "NEVER",
+      "tools": ["*"],
+      "pathUnder": ["C:/Example/secrets"],
+      "message": "this folder is closed to agents."
+    },
+    {
+      "id": "drive-apps",
+      "class": "ASK",
+      "tools": ["mcp__computer-use__*", "mcp__claude-in-chrome__*", "mcp__Claude_Browser__*", "mcp__MCP_DOCKER__browser_*"],
+      "code": true,
+      "message": "driving the owner's screen or browser could press the approval buttons, so it needs the owner's approval and authenticator code."
+    },
+    {
+      "id": "drive-apps-cli",
+      "class": "ASK",
+      "tools": ["Bash", "PowerShell"],
+      "textContains": ["agent-desktop", "agent-browser", "discord.com/channels"],
+      "code": true,
+      "message": "driving a desktop app or a browser could press the approval buttons, so it needs the owner's approval and authenticator code."
+    },
+    {
+      "id": "prod-deploy",
+      "class": "ASK",
+      "tools": ["Bash", "PowerShell"],
+      "textContains": ["deploy --production"],
+      "message": "a production deploy needs the owner's approval."
+    }
+  ]
+}

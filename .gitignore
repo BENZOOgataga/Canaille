@@ -1,0 +1,19 @@
+# Secrets never belong in this repository
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# Local state: ledger, logs, scratch
+/data/
+/.work/
+*.log
+
+# Types the engine writes beside a loaded mod
+mod/.claude-plugin/types/
+
+node_modules/
+
+# Test scratch
+/.work-test-*/

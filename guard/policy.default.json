@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "denyHint": "The approval service could not take this request: tell the owner in your reply what you need and why.",
+  "rules": [
+    {
+      "id": "marker",
+      "class": "TEST",
+      "tools": ["*"],
+      "textContains": ["CANAILLE_DENY_TEST"],
+      "message": "this call holds the test marker."
+    }
+  ]
+}
